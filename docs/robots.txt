@@ -3,3 +3,5 @@ Disallow: /files/Bishop_JMP.pdf
 Disallow: /files/Bishop_JMP_slides.pdf
 Disallow: /jmp/
 Disallow: /jmp_slides/
+Disallow: /files/Bishop_intro_slides.pdf
+Disallow: /intro_slides/
