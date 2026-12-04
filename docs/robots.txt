@@ -5,3 +5,5 @@ Disallow: /jmp/
 Disallow: /jmp_slides/
 Disallow: /files/Bishop_intro_slides.pdf
 Disallow: /intro_slides/
+Disallow: /files/Bishop_EWMES_slides.pdf
+Disallow: /ewmes_slides/

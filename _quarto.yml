@@ -5,6 +5,7 @@ project:
     - jmp/index.html
     - jmp_slides/index.html
     - intro_slides/index.html
+    - ewmes_slides/index.html
     - cv/index.html
     - files/*.pdf
     - robots.txt
